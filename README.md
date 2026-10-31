@@ -112,11 +112,6 @@ UI/UX       ██████░░░░  60%
 
 <br/><br/>
 
-<img src="https://github-readme-stats.vercel.app/api?username=RayhanDwiSputra&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" height="160" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RayhanDwiSputra&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="160" />
-
-<br/><br/>
-
 **📅 Grafik Kontribusi**
 
 <img src="https://ghchart.rshah.org/00D4FF/RayhanDwiSputra" alt="Contribution Graph" width="95%" />
