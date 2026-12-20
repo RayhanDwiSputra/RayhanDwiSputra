@@ -12,15 +12,12 @@
 Nama: Rayhan Dwi Saputra
 Peran: Mahasiswa Teknik Informatika @ UTB
 Fokus: Web Development • Mobile Development • UI/UX Design
-Portfolio: [https://portofolio-fawn-seven.vercel.app/](https://portofolio-fawn-seven.vercel.app/)
 Motto: "Every expert was once a beginner."
 ```
 
 Saya adalah mahasiswa **Teknik Informatika** di **Universitas Teknologi Bandung (UTB)**, Fakultas Industri Kreatif, yang sedang aktif membangun berbagai project — mulai dari sistem informasi rumah sakit berbasis Android, aplikasi desktop dengan Java Swing, hingga eksplorasi UI/UX di Figma. Saya percaya bahwa kombinasi antara logika pemrograman yang solid dan desain yang intuitif adalah kunci membuat produk yang benar-benar dipakai orang. 🚀
 
 Di luar coding, saya juga senang mengulik **worldbuilding** dan menulis cerita — karena buat saya, membangun aplikasi dan membangun cerita sama-sama soal merancang sistem yang koheren. ✍️
-
-🌐 **Lihat portofolio lengkap:** [portofolio-fawn-seven.vercel.app](https://portofolio-fawn-seven.vercel.app/)
 
 ---
 
