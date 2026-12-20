@@ -12,12 +12,15 @@
 Nama: Rayhan Dwi Saputra
 Peran: Mahasiswa Teknik Informatika @ UTB
 Fokus: Web Development • Mobile Development • UI/UX Design
+Portfolio: [https://portofolio-fawn-seven.vercel.app/](https://portofolio-fawn-seven.vercel.app/)
 Motto: "Every expert was once a beginner."
 ```
 
 Saya adalah mahasiswa **Teknik Informatika** di **Universitas Teknologi Bandung (UTB)**, Fakultas Industri Kreatif, yang sedang aktif membangun berbagai project — mulai dari sistem informasi rumah sakit berbasis Android, aplikasi desktop dengan Java Swing, hingga eksplorasi UI/UX di Figma. Saya percaya bahwa kombinasi antara logika pemrograman yang solid dan desain yang intuitif adalah kunci membuat produk yang benar-benar dipakai orang. 🚀
 
 Di luar coding, saya juga senang mengulik **worldbuilding** dan menulis cerita — karena buat saya, membangun aplikasi dan membangun cerita sama-sama soal merancang sistem yang koheren. ✍️
+
+🌐 **Lihat portofolio lengkap:** [portofolio-fawn-seven.vercel.app](https://portofolio-fawn-seven.vercel.app/)
 
 ---
 
@@ -126,6 +129,7 @@ UI/UX       ██████░░░░  60%
 
 <div align="center">
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-00D4FF?style=for-the-badge&logo=vercel&logoColor=black)](https://portofolio-fawn-seven.vercel.app/)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/rayhandwisputra)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rayhan-dwi-saputra-b420092a5/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rayhansaputra454@email.com)
