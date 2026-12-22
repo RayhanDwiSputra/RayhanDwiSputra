@@ -134,9 +134,7 @@ UI/UX       ██████░░░░  60%
 </div>
 
 <div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=RayhanDwiSputra&color=00d4ff&style=flat-square&label=Profile+Views" alt="Profile Views" />
-
+  
 <br/><br/>
 
 ⭐ *Jangan lupa follow dan star repo ini kalau bermanfaat!*
